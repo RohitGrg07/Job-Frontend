@@ -24,7 +24,7 @@ export function BrandLogo({
       />
       {showText && (
         <span className="text-lg font-semibold text-slate-900 tracking-tight">
-          Global Advanced OPC
+          Global Advance OPC
         </span>
       )}
     </div>
